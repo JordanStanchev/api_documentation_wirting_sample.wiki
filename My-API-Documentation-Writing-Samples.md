@@ -19,6 +19,8 @@ give an example of how it may look like:
 
 what at the requests you can use....
 what can you expect as a response..
+200 OK...
+400 Bad Request... 
 
 
 ## Functionality
@@ -36,6 +38,7 @@ End-point for this operation:
 
 `{{baseUrl}}/v1/balance`
 
+#### Responses
 Responses will return standard codes.
 
 Response Code `200: OK `
@@ -64,6 +67,10 @@ Response Code `200: OK `
 }`
 
 
+
+#### Parameters:
+
+`parameter1 `- this is when you should use it; type; optional/mandatory; do we have prefixed values; enter an example... 
 
 
   
